@@ -13,11 +13,11 @@
 
 ## `01` / What I build
 
-I’m a **backend software engineer** focused on building APIs, multi-tenant systems, developer tools, and automation that remain understandable as the product grows.
+I’m a **backend software engineer** based in Cairo. I build ERP workflows, REST APIs and developer tools. My professional experience includes **Laravel and NestJS**, and my current focus is **Java backend development**.
 
-I care about the parts behind the feature: **architecture, data flow, queues, permissions, reliability, deployment, and developer experience**.
+In a personal project, I built a student enrollment API with **Java, Spring Boot and Spring Data JPA**. It checks that both records exist and that the student hasn’t already joined the course.
 
-`PHP / Laravel` · `TypeScript / NestJS` · `Python / Django` · `PostgreSQL` · `Redis / BullMQ` · `Docker` · `GitHub Actions`
+`Java / Spring Boot` · `PHP / Laravel` · `TypeScript / NestJS` · `Python / Django` · `PostgreSQL` · `Redis / BullMQ` · `Docker` · `GitHub Actions`
 
 <br/>
 
@@ -91,7 +91,7 @@ Turn repetitive engineering work into reusable tools, generators, automation, an
 
 ### Delivery
 
-Treat CI/CD, Docker, debugging, observability, and deployment behavior as part of the architecture—not an afterthought.
+Plan how to test, deploy and monitor each service, from local Docker setup to CI/CD.
 
 </td>
 </tr>
@@ -101,10 +101,9 @@ Treat CI/CD, Docker, debugging, observability, and deployment behavior as part o
 
 ## `04` / Current direction
 
-- Building production-style backend systems with **NestJS, PostgreSQL, Redis, queues, and multi-tenancy**.
-- Improving developer experience through **open-source tooling and automation**.
-- Turning real engineering problems into **portfolio-ready products and reusable systems**.
-- Continuously sharpening **system design, CI/CD, and production debugging** skills.
+- Completing the **IBM Java Developer** program on Coursera and applying what I learn to personal projects.
+- Building multi-tenant applications with **NestJS, PostgreSQL, Redis and BullMQ**.
+- Helping developers automate repetitive work with **Laravel Easy Dev** and **Easy Dev Studio**.
 
 <br/>
 
@@ -112,7 +111,7 @@ Treat CI/CD, Docker, debugging, observability, and deployment behavior as part o
 
 ### Build useful things. Keep the architecture understandable.
 
-Open to **backend engineering opportunities**, technical collaboration, and selected freelance work.
+Open to **Java backend engineering roles**, technical collaboration, and selected freelance work.
 
 <br/>
 
